@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checklist App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Checklist</h1>
+        <p>
+          Keep your tasks synced by hosting this app on a server you can reach from school and home.
+        </p>
+      </header>
+
+      <section class="card">
+        <form id="item-form" class="item-form">
+          <label class="sr-only" for="item-input">New item</label>
+          <input
+            id="item-input"
+            name="item"
+            type="text"
+            placeholder="Add a task"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Add</button>
+        </form>
+
+        <div class="filters">
+          <button class="filter-btn is-active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="items" class="items"></ul>
+      </section>
+    </main>
+
+    <template id="item-template">
+      <li class="item">
+        <label class="item-label">
+          <input type="checkbox" class="item-toggle" />
+          <span class="item-text"></span>
+        </label>
+        <div class="item-actions">
+          <button class="edit-btn" type="button">Edit</button>
+          <button class="delete-btn" type="button">Delete</button>
+        </div>
+      </li>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

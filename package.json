@@ -1,0 +1,9 @@
+{
+  "name": "checklist-app",
+  "version": "1.0.0",
+  "description": "A simple checklist app accessible from any device when hosted.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

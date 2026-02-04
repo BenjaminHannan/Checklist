@@ -16,67 +16,26 @@
       </header>
 
       <section class="card">
-        <div class="layout">
-          <div>
-            <form id="item-form" class="item-form">
-              <label class="sr-only" for="item-input">New item</label>
-              <input
-                id="item-input"
-                name="item"
-                type="text"
-                placeholder="Add a task"
-                autocomplete="off"
-                required
-              />
-              <select id="class-select" aria-label="Class">
-                <option value="">No class</option>
-              </select>
-              <input id="date-input" type="date" />
-              <button type="submit">Add</button>
-            </form>
+        <form id="item-form" class="item-form">
+          <label class="sr-only" for="item-input">New item</label>
+          <input
+            id="item-input"
+            name="item"
+            type="text"
+            placeholder="Add a task"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Add</button>
+        </form>
 
-            <div class="filters">
-              <button class="filter-btn is-active" data-filter="all">All</button>
-              <button class="filter-btn" data-filter="active">Active</button>
-              <button class="filter-btn" data-filter="completed">Completed</button>
-              <select id="class-filter" aria-label="Filter by class">
-                <option value="">All classes</option>
-              </select>
-            </div>
-
-            <div class="list-header">
-              <h2 id="list-title">Tasks for</h2>
-              <span id="selected-date" class="badge"></span>
-            </div>
-            <ul id="items" class="items"></ul>
-          </div>
-
-          <aside class="sidebar">
-            <div class="panel">
-              <h2>Classes</h2>
-              <form id="class-form" class="class-form">
-                <input
-                  id="class-input"
-                  type="text"
-                  placeholder="Add a class"
-                  autocomplete="off"
-                  required
-                />
-                <button type="submit">Add</button>
-              </form>
-              <ul id="class-list" class="class-list"></ul>
-            </div>
-
-            <div class="panel">
-              <div class="calendar-header">
-                <button id="prev-month" type="button" aria-label="Previous month">◀</button>
-                <h2 id="calendar-title"></h2>
-                <button id="next-month" type="button" aria-label="Next month">▶</button>
-              </div>
-              <div class="calendar-grid" id="calendar-grid"></div>
-            </div>
-          </aside>
+        <div class="filters">
+          <button class="filter-btn is-active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
         </div>
+
+        <ul id="items" class="items"></ul>
       </section>
     </main>
 
@@ -86,10 +45,6 @@
           <input type="checkbox" class="item-toggle" />
           <span class="item-text"></span>
         </label>
-        <div class="item-meta">
-          <span class="item-class"></span>
-          <span class="item-date"></span>
-        </div>
         <div class="item-actions">
           <button class="edit-btn" type="button">Edit</button>
           <button class="delete-btn" type="button">Delete</button>
